@@ -23,6 +23,7 @@
         plasma = ./modules/desktop/plasma.nix;
         hyprland = ./modules/desktop/hyprland.nix;
         development = ./modules/profiles/development.nix;
+        sandbox = ./modules/profiles/sandbox.nix;
       };
     };
 }
