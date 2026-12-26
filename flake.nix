@@ -44,6 +44,8 @@
         sandbox-aarch64 = mkHost "aarch64-linux" ./hosts/examples/sandbox.nix;
         agent = mkHost "x86_64-linux" ./hosts/examples/agent.nix;
         agent-aarch64 = mkHost "aarch64-linux" ./hosts/examples/agent.nix;
+        server = mkHost "x86_64-linux" ./hosts/examples/server.nix;
+        server-aarch64 = mkHost "aarch64-linux" ./hosts/examples/server.nix;
       };
     };
 }
