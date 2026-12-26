@@ -15,6 +15,8 @@
     in
     {
       inherit systems;
-      nixosModules = { };
+      nixosModules = {
+        nix = ./modules/common/nix.nix;
+      };
     };
 }

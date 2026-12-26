@@ -1,3 +1,3 @@
 {
-  # Recipe modules are registered here as later waves land.
+  nix = ./common/nix.nix;
 }
