@@ -21,6 +21,7 @@
         daily = ./modules/profiles/daily.nix;
         gnome = ./modules/desktop/gnome.nix;
         plasma = ./modules/desktop/plasma.nix;
+        hyprland = ./modules/desktop/hyprland.nix;
       };
     };
 }
