@@ -5,4 +5,5 @@
   gnome = ./desktop/gnome.nix;
   plasma = ./desktop/plasma.nix;
   hyprland = ./desktop/hyprland.nix;
+  development = ./profiles/development.nix;
 }

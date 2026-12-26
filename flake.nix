@@ -22,6 +22,7 @@
         gnome = ./modules/desktop/gnome.nix;
         plasma = ./modules/desktop/plasma.nix;
         hyprland = ./modules/desktop/hyprland.nix;
+        development = ./modules/profiles/development.nix;
       };
     };
 }
