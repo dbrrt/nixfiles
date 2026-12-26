@@ -8,4 +8,5 @@
   development = ./profiles/development.nix;
   sandbox = ./profiles/sandbox.nix;
   kernel = ./profiles/kernel.nix;
+  agentic = ./profiles/agentic.nix;
 }
