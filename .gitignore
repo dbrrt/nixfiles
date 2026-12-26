@@ -1,0 +1,14 @@
+# Spec Kit feature specs stay local
+specs/
+
+# Nix
+result
+result-*
+
+# Editors and local settings
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
