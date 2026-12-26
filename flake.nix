@@ -46,6 +46,8 @@
         agent-aarch64 = mkHost "aarch64-linux" ./hosts/examples/agent.nix;
         server = mkHost "x86_64-linux" ./hosts/examples/server.nix;
         server-aarch64 = mkHost "aarch64-linux" ./hosts/examples/server.nix;
+        security-lab = mkHost "x86_64-linux" ./hosts/examples/security-lab.nix;
+        security-lab-aarch64 = mkHost "aarch64-linux" ./hosts/examples/security-lab.nix;
       };
     };
 }
