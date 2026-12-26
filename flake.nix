@@ -1,0 +1,20 @@
+{
+  description = "Curated NixOS recipes";
+
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+  };
+
+  outputs =
+    { self, nixpkgs }:
+    let
+      systems = [
+        "aarch64-linux"
+        "x86_64-linux"
+      ];
+    in
+    {
+      inherit systems;
+      nixosModules = { };
+    };
+}
