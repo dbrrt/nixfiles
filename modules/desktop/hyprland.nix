@@ -1,5 +1,8 @@
 { ... }:
-
 {
-  programs.hyprland.enable = true;
+  nixos.modules.hyprland-system =
+    { ... }:
+    {
+      programs.hyprland.enable = true;
+    };
 }

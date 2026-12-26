@@ -4,7 +4,7 @@ description: QEMU guests that compose the recipes.
 icon: hard-drive
 ---
 
-Example hosts live under `hosts/examples/`. Each one imports the VM guest template and a recipe set. Flake outputs exist for `x86_64-linux` and `aarch64-linux`.
+Example hosts live under `hosts/examples/`. Each host directory registers a QEMU guest that imports `lib/vm-guest.nix` and a recipe set. Flake outputs exist for `x86_64-linux` and `aarch64-linux`.
 
 | Output | Composition |
 | --- | --- |

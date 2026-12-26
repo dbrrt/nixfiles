@@ -2,10 +2,7 @@
 
 {
   imports = [
-    ./vm-guest.nix
-    ../../modules/profiles/daily.nix
-    ../../modules/desktop/gnome.nix
-    ../../modules/profiles/development.nix
+    ../../../lib/vm-guest.nix
   ];
 
   networking.hostName = "workstation";

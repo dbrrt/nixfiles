@@ -2,10 +2,7 @@
 
 {
   imports = [
-    ./vm-guest.nix
-    ../../modules/common/nix.nix
-    ../../modules/common/base.nix
-    ../../modules/profiles/server.nix
+    ../../../lib/vm-guest.nix
   ];
 
   networking.hostName = "server";

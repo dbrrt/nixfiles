@@ -13,10 +13,11 @@ agentic tooling, servers, and security investigation. Principles are in
 
 ## Layout
 
-- `modules/common/` — Nix settings and base system
-- `modules/profiles/` — daily, development, sandbox, kernel, agentic, server, security
-- `modules/desktop/` — optional GNOME, Plasma, Hyprland
+- `lib/` — module discovery and the QEMU guest template
+- `modules/` — flake-parts wiring and recipe system modules
+- `profiles/` — public recipe compositions
 - `hosts/examples/` — QEMU guest examples
+- `overlays/` — nixpkgs overlays
 - `docs/` — OpenMint catalog
 
 Hosts own disks, bootloader, hostname, users, and keys.
