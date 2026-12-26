@@ -38,6 +38,8 @@
       nixosConfigurations = {
         workstation = mkHost "x86_64-linux" ./hosts/examples/workstation.nix;
         workstation-aarch64 = mkHost "aarch64-linux" ./hosts/examples/workstation.nix;
+        kernel-lab = mkHost "x86_64-linux" ./hosts/examples/kernel-lab.nix;
+        kernel-lab-aarch64 = mkHost "aarch64-linux" ./hosts/examples/kernel-lab.nix;
       };
     };
 }
