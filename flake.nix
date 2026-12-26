@@ -18,6 +18,7 @@
       nixosModules = {
         nix = ./modules/common/nix.nix;
         base = ./modules/common/base.nix;
+        daily = ./modules/profiles/daily.nix;
       };
     };
 }
