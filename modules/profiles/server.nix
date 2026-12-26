@@ -10,9 +10,7 @@
     };
   };
 
-  services.journald.extraConfig = ''
-    SystemMaxUse=500M
-  '';
+  services.journald.settings.Journal.SystemMaxUse = "500M";
 
   system.autoUpgrade = {
     enable = lib.mkDefault true;
