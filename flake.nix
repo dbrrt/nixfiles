@@ -42,6 +42,8 @@
         kernel-lab-aarch64 = mkHost "aarch64-linux" ./hosts/examples/kernel-lab.nix;
         sandbox = mkHost "x86_64-linux" ./hosts/examples/sandbox.nix;
         sandbox-aarch64 = mkHost "aarch64-linux" ./hosts/examples/sandbox.nix;
+        agent = mkHost "x86_64-linux" ./hosts/examples/agent.nix;
+        agent-aarch64 = mkHost "aarch64-linux" ./hosts/examples/agent.nix;
       };
     };
 }
