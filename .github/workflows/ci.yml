@@ -27,3 +27,9 @@ jobs:
           done
       - name: Flake check
         run: nix flake check --no-build
+      - name: Write lockfile
+        run: nix flake lock
+      - uses: actions/upload-artifact@v4
+        with:
+          name: flake-lock
+          path: flake.lock
