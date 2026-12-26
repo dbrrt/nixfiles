@@ -20,6 +20,7 @@
         base = ./modules/common/base.nix;
         daily = ./modules/profiles/daily.nix;
         gnome = ./modules/desktop/gnome.nix;
+        plasma = ./modules/desktop/plasma.nix;
       };
     };
 }
