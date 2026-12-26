@@ -61,6 +61,7 @@ Clone the repository, then evaluate the flake on a Linux builder.
 | Task | Description |
 | --- | --- |
 | `nix flake check` | Evaluate the flake outputs |
+| `nix fmt` | Format Nix files |
 | `nixos-rebuild build --flake .#workstation` | Build the workstation example |
 | `openmint validate docs` | Check the OpenMint catalog |
 | `openmint build docs --out dist` | Write the docs site |

@@ -25,6 +25,7 @@ Hosts own disks, bootloader, hostname, users, and keys.
 
 ```
 nix flake check
+nix fmt
 nixos-rebuild build --flake .#workstation
 openmint validate docs
 openmint build docs --out dist

@@ -12,6 +12,7 @@
         "aarch64-linux"
         "x86_64-linux"
       ];
+      forAllSystems = nixpkgs.lib.genAttrs systems;
       mkHost =
         system: hostModule:
         nixpkgs.lib.nixosSystem {
@@ -49,6 +50,9 @@
         security-lab = mkHost "x86_64-linux" ./hosts/examples/security-lab.nix;
         security-lab-aarch64 = mkHost "aarch64-linux" ./hosts/examples/security-lab.nix;
       };
+      formatter = forAllSystems (
+        system: nixpkgs.legacyPackages.${system}.nixfmt
+      );
       checks = {
         x86_64-linux = {
           workstation = self.nixosConfigurations.workstation.config.system.build.toplevel;
