@@ -5,6 +5,10 @@ specs/
 result
 result-*
 
+# OpenMint
+dist/
+.openmint/
+
 # Editors and local settings
 .DS_Store
 Thumbs.db

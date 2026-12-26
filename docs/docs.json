@@ -1,0 +1,45 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "name": "Nix Recipes",
+  "description": "Reusable NixOS modules for daily machines, development, sandboxes, kernel work, agents, servers, and investigation.",
+  "theme": "aspen",
+  "version": 2,
+  "colors": {
+    "primary": "#5277C3",
+    "light": "#7EB6FF"
+  },
+  "navbar": {
+    "links": [
+      { "type": "github", "href": "https://github.com/dbrrt/nix-recipes" }
+    ]
+  },
+  "footer": {
+    "socials": { "github": "https://github.com/dbrrt/nix-recipes" }
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get started",
+        "pages": ["index", "install", "quickstart"]
+      },
+      {
+        "group": "Recipes",
+        "pages": [
+          "recipes",
+          "daily",
+          "desktops",
+          "development",
+          "sandbox",
+          "kernel",
+          "agentic",
+          "server",
+          "security"
+        ]
+      },
+      {
+        "group": "Examples",
+        "pages": ["hosts"]
+      }
+    ]
+  }
+}

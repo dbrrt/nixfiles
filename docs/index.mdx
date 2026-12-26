@@ -1,0 +1,23 @@
+---
+title: Nix Recipes
+sidebarTitle: Overview
+description: Reusable NixOS modules for daily machines, development, sandboxes, kernel work, agents, servers, and investigation.
+icon: book-open
+---
+
+Nix Recipes is a flake of importable NixOS modules. A host picks the recipes it needs. Disks, bootloader, hostname, users, and keys stay in the host.
+
+<Columns cols={2}>
+  <Card title="Install" icon="download" href="/install">
+    Add the flake input and import a module.
+  </Card>
+  <Card title="Quickstart" icon="rocket" href="/quickstart">
+    Build an example guest configuration.
+  </Card>
+  <Card title="Recipes" icon="layers" href="/recipes">
+    The curated list and when to import each module.
+  </Card>
+  <Card title="Example hosts" icon="server" href="/hosts">
+    QEMU guests for both Linux architectures.
+  </Card>
+</Columns>

@@ -1,0 +1,9 @@
+---
+title: Server
+description: Hardened SSH, journal limits, and unattended upgrades.
+icon: server
+---
+
+Import `nixosModules.server` for OpenSSH with password login off, a 500M journal cap, and `system.autoUpgrade`.
+
+The server profile does not enable a desktop. Put SSH keys on the host. The example server guest turns password login back on because it has no key.

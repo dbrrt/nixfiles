@@ -1,0 +1,29 @@
+---
+title: Install
+description: Add the flake input and import a recipe module.
+icon: download
+---
+
+Nix Recipes requires Nix with flakes enabled.
+
+Add the input to the host flake:
+
+```nix
+{
+  inputs.nix-recipes.url = "github:dbrrt/nix-recipes";
+}
+```
+
+Import the modules the host needs:
+
+```nix
+{
+  imports = [
+    inputs.nix-recipes.nixosModules.daily
+    inputs.nix-recipes.nixosModules.gnome
+    inputs.nix-recipes.nixosModules.development
+  ];
+}
+```
+
+Keep disks, bootloader, hostname, users, and SSH keys in the host files.

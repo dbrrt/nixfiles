@@ -1,0 +1,20 @@
+---
+title: Example hosts
+description: QEMU guests that compose the recipes.
+icon: hard-drive
+---
+
+Example hosts live under `hosts/examples/`. Each one imports the VM guest template and a recipe set. Flake outputs exist for `x86_64-linux` and `aarch64-linux`.
+
+| Output | Composition |
+| --- | --- |
+| `workstation` | daily, GNOME, development |
+| `kernel-lab` | daily, development, kernel |
+| `sandbox` | sandbox on the common base |
+| `agent` | development, agentic |
+| `server` | server |
+| `security-lab` | security, sandbox |
+
+Append `-aarch64` for the ARM outputs, for example `workstation-aarch64`.
+
+The guest template uses placeholder disks and the `nixos` account. A real host replaces those files.

@@ -1,0 +1,24 @@
+---
+title: Recipe catalog
+description: When to import each NixOS module.
+icon: layers
+---
+
+Import only the recipes a host needs. Daily already imports the common Nix and base modules.
+
+| Module | Import when | Pairs with |
+| --- | --- | --- |
+| `nix` | The host wants flakes, weekly GC, and store optimisation | `base` |
+| `base` | The host wants locale defaults, a small CLI set, and NetworkManager | `nix` |
+| `daily` | The machine is a workstation | one desktop module, `development` |
+| `gnome` | The workstation uses GNOME | `daily` |
+| `plasma` | The workstation uses Plasma | `daily` |
+| `hyprland` | The workstation uses Hyprland | `daily` |
+| `development` | The host needs compilers, git, direnv, and Podman | `daily` or `agentic` |
+| `sandbox` | The host needs bubblewrap, nspawn, and isolated Podman | `security` |
+| `kernel` | The host builds or debugs kernels | `development` |
+| `agentic` | The host runs coding agents from a CLI baseline | `development` |
+| `server` | The host is a server with hardened SSH | `nix`, `base` |
+| `security` | The host investigates captures, disks, and binaries | `sandbox` |
+
+Desktop modules are optional and independent. Import one desktop on a daily host.

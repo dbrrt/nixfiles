@@ -1,0 +1,19 @@
+---
+title: Quickstart
+description: Evaluate an example guest configuration.
+icon: rocket
+---
+
+From a checkout, build the workstation example for the current Linux system.
+
+```bash
+nixos-rebuild build --flake .#workstation
+```
+
+On aarch64-linux, use the matching output:
+
+```bash
+nixos-rebuild build --flake .#workstation-aarch64
+```
+
+The example guests use the placeholder account `nixos` with password `nixos`. Replace that account on a real host.

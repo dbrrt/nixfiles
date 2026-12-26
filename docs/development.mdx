@@ -1,0 +1,24 @@
+---
+title: Development
+description: Compilers, git, direnv, Podman, and optional language toolchains.
+icon: code
+---
+
+Import `nixosModules.development` for git, GCC, make, CMake, pkg-config, direnv, and Podman.
+
+Language toolchains are off until the host enables them:
+
+```nix
+{
+  nixRecipes.development.languages = {
+    zig = true;
+    rust = true;
+    go = true;
+    python = true;
+    node = true;
+    bun = true;
+  };
+}
+```
+
+Each language can be enabled without the others.
