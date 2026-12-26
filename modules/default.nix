@@ -9,4 +9,5 @@
   sandbox = ./profiles/sandbox.nix;
   kernel = ./profiles/kernel.nix;
   agentic = ./profiles/agentic.nix;
+  server = ./profiles/server.nix;
 }

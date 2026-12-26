@@ -26,6 +26,7 @@
         sandbox = ./modules/profiles/sandbox.nix;
         kernel = ./modules/profiles/kernel.nix;
         agentic = ./modules/profiles/agentic.nix;
+        server = ./modules/profiles/server.nix;
       };
     };
 }
