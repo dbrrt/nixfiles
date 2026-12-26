@@ -12,6 +12,12 @@
         "aarch64-linux"
         "x86_64-linux"
       ];
+      mkHost =
+        system: hostModule:
+        nixpkgs.lib.nixosSystem {
+          inherit system;
+          modules = [ hostModule ];
+        };
     in
     {
       inherit systems;
@@ -28,6 +34,10 @@
         agentic = ./modules/profiles/agentic.nix;
         server = ./modules/profiles/server.nix;
         security = ./modules/profiles/security.nix;
+      };
+      nixosConfigurations = {
+        workstation = mkHost "x86_64-linux" ./hosts/examples/workstation.nix;
+        workstation-aarch64 = mkHost "aarch64-linux" ./hosts/examples/workstation.nix;
       };
     };
 }
