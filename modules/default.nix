@@ -7,4 +7,5 @@
   hyprland = ./desktop/hyprland.nix;
   development = ./profiles/development.nix;
   sandbox = ./profiles/sandbox.nix;
+  kernel = ./profiles/kernel.nix;
 }

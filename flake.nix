@@ -24,6 +24,7 @@
         hyprland = ./modules/desktop/hyprland.nix;
         development = ./modules/profiles/development.nix;
         sandbox = ./modules/profiles/sandbox.nix;
+        kernel = ./modules/profiles/kernel.nix;
       };
     };
 }
