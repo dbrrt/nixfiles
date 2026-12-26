@@ -49,5 +49,23 @@
         security-lab = mkHost "x86_64-linux" ./hosts/examples/security-lab.nix;
         security-lab-aarch64 = mkHost "aarch64-linux" ./hosts/examples/security-lab.nix;
       };
+      checks = {
+        x86_64-linux = {
+          workstation = self.nixosConfigurations.workstation.config.system.build.toplevel;
+          kernel-lab = self.nixosConfigurations.kernel-lab.config.system.build.toplevel;
+          sandbox = self.nixosConfigurations.sandbox.config.system.build.toplevel;
+          agent = self.nixosConfigurations.agent.config.system.build.toplevel;
+          server = self.nixosConfigurations.server.config.system.build.toplevel;
+          security-lab = self.nixosConfigurations.security-lab.config.system.build.toplevel;
+        };
+        aarch64-linux = {
+          workstation = self.nixosConfigurations.workstation-aarch64.config.system.build.toplevel;
+          kernel-lab = self.nixosConfigurations.kernel-lab-aarch64.config.system.build.toplevel;
+          sandbox = self.nixosConfigurations.sandbox-aarch64.config.system.build.toplevel;
+          agent = self.nixosConfigurations.agent-aarch64.config.system.build.toplevel;
+          server = self.nixosConfigurations.server-aarch64.config.system.build.toplevel;
+          security-lab = self.nixosConfigurations.security-lab-aarch64.config.system.build.toplevel;
+        };
+      };
     };
 }

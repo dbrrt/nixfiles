@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/dbrrt/nix-recipes/actions/workflows/ci.yml"><img alt="Tests" src="https://img.shields.io/github/actions/workflow/status/dbrrt/nix-recipes/ci.yml?branch=main&label=tests" /></a>
+</p>
+
+<p align="center">
   <a href="docs/index.mdx">Docs</a> ·
   <a href="#install">Install</a> ·
   <a href="#features">Features</a> ·
