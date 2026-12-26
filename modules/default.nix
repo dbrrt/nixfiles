@@ -10,4 +10,5 @@
   kernel = ./profiles/kernel.nix;
   agentic = ./profiles/agentic.nix;
   server = ./profiles/server.nix;
+  security = ./profiles/security.nix;
 }

@@ -27,6 +27,7 @@
         kernel = ./modules/profiles/kernel.nix;
         agentic = ./modules/profiles/agentic.nix;
         server = ./modules/profiles/server.nix;
+        security = ./modules/profiles/security.nix;
       };
     };
 }
