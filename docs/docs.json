@@ -1,5 +1,5 @@
 {
-  "$schema": "https://mintlify.com/docs.json",
+  "$schema": "https://dbrrt.github.io/openmint/docs.json",
   "name": "Nix Recipes",
   "description": "Reusable NixOS modules for daily machines, development, sandboxes, kernel work, agents, servers, and investigation.",
   "theme": "aspen",
